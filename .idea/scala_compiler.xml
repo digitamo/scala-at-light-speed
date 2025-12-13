@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ScalaCompilerConfiguration">
-    <profile name="sbt 1" modules="youtube-scala,scala-at-light-speed" />
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="scala-at-light-speed,youtube-scala" />
+    <profile name="sbt 2" modules="scala-at-light-speed.test">
+      <parameters>
+        <parameter value="-Yrangepos" />
+        <parameter value="-P:semanticdb:synthetics:on" />
+        <parameter value="-P:semanticdb:failures:warning" />
+        <parameter value="-P:semanticdb:sourceroot:C:\Users\osama\workspace\rockthejvm\scala-at-light-speed" />
+        <parameter value="-P:semanticdb:targetroot:C:\Users\osama\workspace\rockthejvm\scala-at-light-speed\target\scala-2.13\test-meta" />
+      </parameters>
+      <plugins>
+        <plugin path="C:\Users\osama\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scalameta\semanticdb-scalac_2.13.1\4.8.4\semanticdb-scalac_2.13.1-4.8.4.jar" />
+      </plugins>
+    </profile>
+    <profile name="sbt 3" modules="scala-at-light-speed.main">
+      <parameters>
+        <parameter value="-Yrangepos" />
+        <parameter value="-P:semanticdb:synthetics:on" />
+        <parameter value="-P:semanticdb:failures:warning" />
+        <parameter value="-P:semanticdb:sourceroot:C:\Users\osama\workspace\rockthejvm\scala-at-light-speed" />
+        <parameter value="-P:semanticdb:targetroot:C:\Users\osama\workspace\rockthejvm\scala-at-light-speed\target\scala-2.13\meta" />
+      </parameters>
+      <plugins>
+        <plugin path="C:\Users\osama\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scalameta\semanticdb-scalac_2.13.1\4.8.4\semanticdb-scalac_2.13.1-4.8.4.jar" />
+      </plugins>
+    </profile>
   </component>
 </project>

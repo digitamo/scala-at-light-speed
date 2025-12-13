@@ -1,0 +1,7 @@
+{
+    "files.watcherExclude": {
+        "**/target": true
+    },
+    "metals.javaHome": "/home/digitamo/.sdkman/candidates/java/current",
+    "metals.sbtScript": "/home/digitamo/.sdkman/candidates/sbt/current/bin/sbt"
+}
