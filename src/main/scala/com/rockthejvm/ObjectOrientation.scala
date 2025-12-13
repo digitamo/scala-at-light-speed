@@ -3,10 +3,11 @@ package com.rockthejvm
 object ObjectOrientation extends App {
   // class and instance
   class Animal {
+    val age: Int = 0
     def eat() = println("I'm eating")
   }
   val anAnimal = new Animal {
-    val age: Int = 0
+    override val age: Int = 1
   }
 
   // inheritance
