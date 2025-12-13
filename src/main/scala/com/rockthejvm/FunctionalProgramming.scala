@@ -94,9 +94,9 @@ object FunctionalProgramming extends App {
   val byTwo = aRange.map(_ * 2).toList
 
   // tuples 
+  // tuples are fixed-size collections of values of different types.
   val aTuple: (Int, String) = (2, "Hello, Scala")
   // tuples can also be expressed as: val aTuple = 2 -> "Hello, Scala". However, the -> syntax is only available for tuples of 2 elements.
-  // tuples are fixed-size collections of values of different types.
 
   // maps
   // maps are collections of key-value pairs. the key value pairs are the same as tuples.
