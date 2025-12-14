@@ -8,7 +8,7 @@ class Basics extends App{
   val aBoolean = false
 
   val aString = "I love Scala"
-  val aComposedString = "I" + " " + "lova Scala"
+  val aComposedString = "I" + " " + "love Scala"
   val anInterpolatedString = s"The meaning of life is: $meaningOfLife"
 
   // expressions = structures that can be reduced to a value
