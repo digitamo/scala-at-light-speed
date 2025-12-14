@@ -64,7 +64,7 @@ object FunctionalProgramming extends App {
 
   // Collections 
   val aList = List(1, 2, 3, 4, 5)
-  val first = aList.heads
+  val first = aList.head
   val rest = aList.tail
   val aPrependedList = 0 :: aList // List(0, 1, 2, 3, 4, 5)
   val anExtendedList = 0 +: aList :+ 6 // List(0, 1, 2, 3, 4, 5, 6)

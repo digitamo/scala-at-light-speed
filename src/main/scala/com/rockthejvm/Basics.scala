@@ -48,7 +48,7 @@ class Basics extends App{
 
 
   // calculate the second-highest value in a list
-  val list = List.range(1, 5)
+  val list = List.range(1, 5) // same as (1 to 4).toList
   private def getSecondHighest(
                         l: List[Int],
                         highest: Int,
